@@ -1,6 +1,6 @@
 # Patryk
 
-Warszawa. Buduję małe narzędzia, które zostają na komputerze użytkownika i nie wysyłają nic na zewnątrz.
+Warszawa. Takie tam prywatne projekty:
 
 ## Projekty
 
